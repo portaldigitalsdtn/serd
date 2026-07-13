@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5">
+  <title>65.547.393 Sergio Gomes Andrade · Alimentos</title>
+  <!-- SEO Básico -->
+  <meta name="description" content="Comércio varejista de produtos alimentícios em Pindoretama-CE. Empresa privada, MEI, ativa desde 2026.">
+  <link rel="canonical" href="https://seudominio.firebaseapp.com">
+  <!-- Pré-conexão para imagens ilustrativas (placeholder) -->
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <!-- Font Awesome 6 (gratuito) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    /* ========== RESET E BASE ========== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+      background: #f8fafc;
+      color: #1e293b;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ========== AVISO PRIVADO (topo) ========== */
+    .private-badge {
+      background: #0b2c1f;
+      color: #e2f0e8;
+      padding: 8px 0;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.3px;
+      border-bottom: 2px solid #2b6e4f;
+      text-align: center;
+    }
+    .private-badge i {
+      color: #7bc9a4;
+      margin-right: 8px;
+    }
+    .private-badge span {
+      background: #1f4d38;
+      padding: 2px 14px;
+      border-radius: 30px;
+      margin: 0 6px;
+      font-weight: 600;
+    }
+
+    /* ========== HEADER / NOME EMPRESA ========== */
+    .header-top {
+      background: white;
+      box-shadow: 0 4px 12px rgba(0, 20, 10, 0.04);
+      padding: 16px 0;
+      border-bottom: 1px solid #e9f0ed;
+    }
+    .header-top .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .company-name {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #0d3b2a;
+      letter-spacing: -0.5px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .company-name small {
+      font-size: 1rem;
+      font-weight: 400;
+      color: #3d6b58;
+      background: #e4f1eb;
+      padding: 0 14px;
+      border-radius: 30px;
+    }
+    .header-tag {
+      background: #dff0e8;
+      padding: 6px 18px;
+      border-radius: 50px;
+      font-size: 0.9rem;
+      color: #18523b;
+      font-weight: 500;
+    }
+    .header-tag i {
+      margin-right: 6px;
+      color: #1b6e4a;
+    }
+
+    /* ========== HERO ========== */
+    .hero {
+      background: linear-gradient(135deg, #0b2a1d 0%, #12382a 100%);
+      position: relative;
+      padding: 50px 0 60px;
+      margin-bottom: 20px;
+      /* imagem de fundo ilustrativa */
+      background-image: url('https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center 30%;
+    }
+    .hero-overlay {
+      background: rgba(8, 28, 19, 0.78);
+      backdrop-filter: blur(1px);
+      padding: 40px 0;
+    }
+    .hero .container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+    .hero-content {
+      flex: 1 1 50%;
+      min-width: 280px;
+      color: white;
+    }
+    .hero-content h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin-bottom: 18px;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    .hero-content h1 i {
+      color: #7bc9a4;
+      margin-right: 8px;
+    }
+    .hero-sub {
+      font-size: 1.2rem;
+      opacity: 0.92;
+      margin-bottom: 28px;
+      max-width: 500px;
+      font-weight: 400;
+    }
+    .hero-check-list {
+      list-style: none;
+      margin-bottom: 32px;
+    }
+    .hero-check-list li {
+      font-size: 1.1rem;
+      padding: 8px 0;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .hero-check-list i {
+      color: #7bc9a4;
+      font-size: 1.3rem;
+      width: 28px;
+      text-align: center;
+    }
+
+    .btn-cta {
+      background: #25a56a;
+      color: white;
+      border: none;
+      padding: 16px 44px;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.2rem;
+      box-shadow: 0 8px 20px rgba(37, 165, 106, 0.4);
+      cursor: pointer;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .btn-cta:hover {
+      background: #1d8a58;
+      transform: scale(1.02);
+      box-shadow: 0 12px 28px rgba(37, 165, 106, 0.5);
+    }
+
+    /* FORMULÁRIO LADO DIREITO */
+    .hero-form {
+      flex: 1 1 40%;
+      min-width: 280px;
+      background: white;
+      padding: 32px 28px;
+      border-radius: 28px;
+      box-shadow: 0 20px 50px rgba(0, 20, 10, 0.45);
+      color: #1e293b;
+    }
+    .hero-form h3 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #0d3b2a;
+    }
+    .hero-form p {
+      margin-bottom: 20px;
+      color: #4a5e55;
+      font-weight: 400;
+    }
+    .form-group {
+      margin-bottom: 16px;
+    }
+    .form-group input {
+      width: 100%;
+      padding: 14px 18px;
+      border: 1px solid #d6e3dd;
+      border-radius: 40px;
+      font-size: 1rem;
+      background: #f9fcfb;
+      transition: 0.2s;
+    }
+    .form-group input:focus {
+      border-color: #25a56a;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(37, 165, 106, 0.2);
+      background: white;
+    }
+    .btn-submit {
+      width: 100%;
+      background: #0d3b2a;
+      color: white;
+      padding: 16px;
+      border: none;
+      border-radius: 60px;
+      font-weight: 700;
+      font-size: 1.1rem;
+      transition: 0.2s;
+      cursor: pointer;
+      margin-top: 8px;
+      box-shadow: 0 4px 10px rgba(13, 59, 42, 0.2);
+    }
+    .btn-submit:hover {
+      background: #1b5a40;
+      transform: scale(1.01);
+    }
+
+    /* ========== COMO FUNCIONA ========== */
+    .section-title {
+      font-size: 2.2rem;
+      font-weight: 700;
+      text-align: center;
+      margin: 50px 0 12px;
+      color: #0b2c1f;
+    }
+    .section-sub {
+      text-align: center;
+      color: #436454;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin: 20px 0 40px;
+    }
+    .card-step {
+      background: white;
+      padding: 30px 20px 28px;
+      border-radius: 28px;
+      box-shadow: 0 8px 24px rgba(0, 30, 15, 0.06);
+      text-align: center;
+      transition: 0.2s;
+      border: 1px solid #e4f0ea;
+    }
+    .card-step:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 40px rgba(0, 40, 20, 0.10);
+    }
+    .card-step i {
+      font-size: 3rem;
+      color: #1e7a50;
+      background: #e2f3ea;
+      padding: 18px;
+      border-radius: 60px;
+      margin-bottom: 16px;
+    }
+    .card-step h4 {
+      font-size: 1.3rem;
+      margin-bottom: 8px;
+      color: #0d3b2a;
+    }
+    .card-step p {
+      color: #3f5c4e;
+    }
+
+    /* ========== SERVIÇOS ========== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin: 20px 0 40px;
+    }
+    .service-card {
+      background: white;
+      border-radius: 28px;
+      padding: 28px 20px;
+      box-shadow: 0 8px 24px rgba(0, 20, 10, 0.04);
+      border: 1px solid #e9f2ed;
+      transition: 0.2s;
+      text-align: center;
+    }
+    .service-card:hover {
+      box-shadow: 0 16px 36px rgba(0, 50, 25, 0.08);
+    }
+    .service-card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 20px;
+      margin-bottom: 18px;
+      background: #e2efe8;
+    }
+    .service-card h4 {
+      font-size: 1.3rem;
+      color: #0d3b2a;
+    }
+    .service-card p {
+      color: #3f5c4e;
+      margin: 8px 0 18px;
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #1e7a50;
+      color: #1e7a50;
+      padding: 10px 28px;
+      border-radius: 60px;
+      font-weight: 600;
+      transition: 0.2s;
+      cursor: pointer;
+      display: inline-block;
+    }
+    .btn-outline:hover {
+      background: #1e7a50;
+      color: white;
+      box-shadow: 0 6px 14px rgba(30, 122, 80, 0.25);
+    }
+
+    /* ========== RODAPÉ ========== */
+    .footer {
+      background: #0b231a;
+      color: #d2e4db;
+      padding: 48px 0 30px;
+      margin-top: 40px;
+      border-top: 4px solid #1d6a4a;
+    }
+    .footer .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+    .footer-col h5 {
+      color: white;
+      font-size: 1.1rem;
+      margin-bottom: 18px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      border-bottom: 2px solid #2b5a44;
+      padding-bottom: 8px;
+    }
+    .footer-col p {
+      margin: 6px 0;
+      font-size: 0.95rem;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .footer-col i {
+      color: #6eb392;
+      width: 20px;
+      text-align: center;
+    }
+    .footer-col .badge-cnpj {
+      background: #1b4534;
+      padding: 2px 12px;
+      border-radius: 30px;
+      font-weight: 500;
+      color: #c6e3d4;
+    }
+    .footer-bottom {
+      border-top: 1px solid #2b4d3b;
+      margin-top: 32px;
+      padding-top: 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: #9bb8ab;
+    }
+    .footer-bottom a {
+      color: #9bb8ab;
+      text-decoration: none;
+      border-bottom: 1px dotted #3f6f58;
+    }
+
+    /* ========== RESPONSIVO ========== */
+    @media (max-width: 760px) {
+      .company-name { font-size: 1.5rem; flex-wrap: wrap; }
+      .hero-content h1 { font-size: 2.2rem; }
+      .hero .container { flex-direction: column; }
+      .hero-form { width: 100%; }
+      .header-top .container { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 480px) {
+      .hero-content h1 { font-size: 1.8rem; }
+      .btn-cta { width: 100%; justify-content: center; }
+      .private-badge { font-size: 0.7rem; }
+    }
+    /* placeholder imagens ilustrativas */
+    .img-placeholder {
+      background: #d5e8df;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #286349;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <!-- AVISO EMPRESA PRIVADA -->
+  <div class="private-badge">
+    <i class="fas fa-building"></i> EMPRESA PRIVADA · 
+    <span>65.547.393 Sergio Gomes Andrade</span> 
+    <i class="fas fa-shield-alt" style="margin-left: 12px;"></i> Atividade: Alimentos em geral
+  </div>
+
+  <!-- HEADER COM NOME DA EMPRESA -->
+  <header class="header-top">
+    <div class="container">
+      <div class="company-name">
+        <i class="fas fa-store-alt" style="color: #1b6e4a;"></i> 
+        65.547.393 Sergio Gomes Andrade
+        <small>MEI</small>
+      </div>
+      <div class="header-tag">
+        <i class="fas fa-map-pin"></i> Pindoretama · CE
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION COM OVERLAY E IMAGEM 100% -->
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="container">
+        <!-- coluna esquerda: texto + CTA -->
+        <div class="hero-content">
+          <h1><i class="fas fa-seedling"></i> Alimentos frescos<br>para sua mesa</h1>
+          <p class="hero-sub">Comércio varejista de produtos alimentícios em geral. Qualidade e confiança em Pindoretama-CE.</p>
+          <ul class="hero-check-list">
+            <li><i class="fas fa-check-circle"></i> Produtos selecionados</li>
+            <li><i class="fas fa-check-circle"></i> Atendimento ágil</li>
+            <li><i class="fas fa-check-circle"></i> Empresa privada, MEI</li>
+          </ul>
+          <button class="btn-cta" onclick="alert('Obrigado pelo interesse! Em breve entraremos em contato.')">
+            <i class="fas fa-phone-alt"></i> Fale conosco
+          </button>
+        </div>
+
+        <!-- coluna direita: formulário moderno -->
+        <div class="hero-form">
+          <h3><i class="fas fa-paper-plane" style="color: #1e7a50;"></i> Fale agora</h3>
+          <p>Preencha e receba nossas novidades.</p>
+          <form onsubmit="event.preventDefault(); alert('Mensagem enviada! (simulação)');">
+            <div class="form-group">
+              <input type="text" placeholder="Seu nome" required>
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="E-mail" required>
+            </div>
+            <div class="form-group">
+              <input type="tel" placeholder="Telefone">
+            </div>
+            <button type="submit" class="btn-submit"><i class="fas fa-arrow-right"></i> Quero contato</button>
+          </form>
+          <p style="font-size: 0.8rem; margin-top: 12px; color: #6b8779;"><i class="fas fa-lock"></i> seus dados estão seguros</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO COMO FUNCIONA (3 etapas) -->
+  <div class="container">
+    <h2 class="section-title"><i class="fas fa-route" style="color: #1e7a50;"></i> Como funciona</h2>
+    <p class="section-sub">Simples, rápido e confiável — atendemos você em 3 etapas.</p>
+    <div class="cards-grid">
+      <div class="card-step">
+        <i class="fas fa-handshake"></i>
+        <h4>1. Contato</h4>
+        <p>Fale conosco pelo formulário ou telefone. Respondemos rápido.</p>
+      </div>
+      <div class="card-step">
+        <i class="fas fa-box-open"></i>
+        <h4>2. Escolha</h4>
+        <p>Selecionamos os melhores produtos alimentícios para você.</p>
+      </div>
+      <div class="card-step">
+        <i class="fas fa-truck"></i>
+        <h4>3. Entrega</h4>
+        <p>Receba em Pindoretama com todo o cuidado e qualidade.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SEÇÃO NOSSOS SERVIÇOS (3 cards com botão) -->
+  <div class="container">
+    <h2 class="section-title"><i class="fas fa-tags" style="color: #1e7a50;"></i> Nossos serviços</h2>
+    <p class="section-sub">Comércio varejista de produtos alimentícios em geral.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80" alt="Alimentos naturais" loading="lazy">
+        <h4>Alimentos in natura</h4>
+        <p>Frutas, verduras e legumes frescos, seleção diária.</p>
+        <button class="btn-outline" onclick="alert('Saiba mais sobre in natura')">Ver mais</button>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80" alt="Produtos industrializados" loading="lazy">
+        <h4>Industrializados</h4>
+        <p>Enlatados, massas, conservas e muito mais.</p>
+        <button class="btn-outline" onclick="alert('Saiba mais sobre industrializados')">Ver mais</button>
+      </div>
+      <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250&q=80" alt="Bebidas e laticínios" loading="lazy">
+        <h4>Bebidas & laticínios</h4>
+        <p>Leite, queijos, iogurtes e sucos naturais.</p>
+        <button class="btn-outline" onclick="alert('Saiba mais sobre bebidas')">Ver mais</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- RODAPÉ PROFISSIONAL -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-col">
+        <h5><i class="fas fa-info-circle"></i> Dados cadastrais</h5>
+        <p><i class="fas fa-id-card"></i> CNPJ: <span class="badge-cnpj">65.547.393/0001-01</span></p>
+        <p><i class="fas fa-building"></i> Razão Social: 65.547.393 Sergio Gomes Andrade</p>
+        <p><i class="fas fa-calendar-alt"></i> Abertura: 08/03/2026 <span style="color:#a2c9b7;">(há 4 meses 5 dias)</span></p>
+        <p><i class="fas fa-balance-scale"></i> Porte: Microempreendedor Individual (MEI)</p>
+        <p><i class="fas fa-gavel"></i> Natureza Jurídica: Empresário (Individual)</p>
+      </div>
+      <div class="footer-col">
+        <h5><i class="fas fa-file-invoice"></i> Regime</h5>
+        <p><i class="fas fa-check-circle" style="color:#7bc9a4;"></i> Opção pelo MEI: Sim</p>
+        <p><i class="fas fa-check-circle" style="color:#7bc9a4;"></i> Opção pelo Simples: Sim</p>
+        <p><i class="fas fa-calendar-day"></i> Data opção Simples: 08/03/2026</p>
+        <p><i class="fas fa-money-bill-wave"></i> Capital Social: R$ 5.000,00</p>
+        <p><i class="fas fa-store"></i> Tipo: Matriz</p>
+        <p><i class="fas fa-circle" style="color:#47b881;"></i> Situação: Ativa</p>
+        <p><i class="fas fa-calendar-check"></i> Data Situação: 08/03/2026</p>
+      </div>
+      <div class="footer-col">
+        <h5><i class="fas fa-shield-alt"></i> Privacidade</h5>
+        <p style="margin-bottom: 10px;">A 65.547.393 Sergio Gomes Andrade respeita sua privacidade. Seus dados são utilizados apenas para contato e atendimento.</p>
+        <p><i class="fas fa-lock"></i> <a href="#" style="color:#b4d9c8; text-decoration: underline dotted;">Política de Privacidade</a></p>
+        <p style="margin-top: 12px; font-size: 0.9rem; background: #183d2e; padding: 8px 12px; border-radius: 40px;">
+          <i class="fas fa-map-marker-alt"></i> Pindoretama · Ceará
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>© 2026 65.547.393 Sergio Gomes Andrade · Empresa privada · CNPJ 65.547.393/0001-01</p>
+      <p style="margin-top: 4px;">Atividade principal: 47.29-6-99 - Comércio varejista de produtos alimentícios em geral</p>
+    </div>
+  </footer>
+</body>
+</html>
